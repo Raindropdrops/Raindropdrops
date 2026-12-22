@@ -8,7 +8,6 @@
   "avatarCrop": { "left": 236, "top": 50, "size": 176 },
   "log": [
     { "date": "Dec 2026", "text": "feat(utcorbit): ship the first iPhone build" },
-    { "date": "Dec 2026", "text": "feat(fx-880): write firmware for an ESP32-S3 handheld", "private": true },
     { "date": "Nov 2026", "text": "feat(travelup): start a trekking map in Flutter", "private": true },
     { "date": "Aug 2026", "text": "feat(utcorbit): release v1.0.0 for Chrome and Edge" },
     { "date": "May 2026", "text": "research(vision): detect, track and count vehicles", "private": true },
@@ -28,7 +27,6 @@
     "tags": ["Extension", "PWA", "Tauri", "Swift"]
   },
   "projects": [
-    { "id": "fx880", "art": "calculator", "name": "FX-880 MOD", "text": "A handheld calculator I built myself: ESP32-S3, 47 keys and a 4-level grey display.", "tags": ["C++", "ESP32-S3"], "private": true },
     { "id": "signals", "art": "signal", "name": "Traffic Light MQTT", "text": "Simulates, monitors and controls traffic signals over MQTT. Student research.", "tags": ["Python", "C++", "MQTT"], "private": true },
     { "id": "vision", "art": "car", "name": "Traffic Vision", "text": "Detects, tracks and counts vehicles from road cameras as they cross a line.", "tags": ["Python", "YOLO", "ByteTrack"], "private": true },
     { "id": "travelup", "art": "mountain", "name": "TravelUp", "text": "A trekking map app for Android, with a prototype trip API behind it.", "tags": ["Flutter", "Node.js"], "private": true },
