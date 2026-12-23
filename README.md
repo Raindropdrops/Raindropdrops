@@ -10,15 +10,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-vision-dark.svg"><img src="profile/cards/project-vision-light.svg" width="49%" alt="Traffic Vision: Detects, tracks and counts vehicles from road cameras as they cross a line."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-travelup-dark.svg"><img src="profile/cards/project-travelup-light.svg" width="49%" alt="TravelUp: A trekking map app for Android, with a prototype trip API behind it."></picture>
-<a href="https://github.com/Raindropdrops/ToolCSDL"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-studypack-dark.svg"><img src="profile/cards/project-studypack-light.svg" width="49%" alt="CSDL Study Pack: Saves course materials from the UTC LMS into a tidy offline study pack."></picture></a></p>
-
-<p align="center"><a href="https://github.com/Raindropdrops/Robotline"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-robotline-dark.svg"><img src="profile/cards/project-robotline-light.svg" width="49%" alt="Robotline: A line-following robot with PID steering, sensor calibration and obstacle handling."></picture></a></p>
+<a href="https://github.com/Raindropdrops/Robotline"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-robotline-dark.svg"><img src="profile/cards/project-robotline-light.svg" width="49%" alt="Robotline: A line-following robot with PID steering, sensor calibration and obstacle handling."></picture></a></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tools: TypeScript, Python, C++, JavaScript, Dart, Swift, Rust, Node.js, Flutter, Tauri, ESP32, MQTT, YOLO, Docker, SQLite, Selenium"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Contribs: 21, Active days: 6, Repos: 7, Languages: 6, Stars: 1"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Python 41%, JavaScript 24%, TSQL 15%, TypeScript 14%, C++ 5%, Other 1%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Contribs: 10, Active days: 3, Repos: 2, Languages: 1, Stars: 0"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="C++ 100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="19 contributions in the last year"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="9 contributions in the last year"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture></p>
