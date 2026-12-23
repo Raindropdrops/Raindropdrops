@@ -30,7 +30,6 @@
     { "id": "signals", "art": "signal", "name": "Traffic Light MQTT", "text": "Simulates, monitors and controls traffic signals over MQTT. Student research.", "tags": ["Python", "C++", "MQTT"], "private": true },
     { "id": "vision", "art": "car", "name": "Traffic Vision", "text": "Detects, tracks and counts vehicles from road cameras as they cross a line.", "tags": ["Python", "YOLO", "ByteTrack"], "private": true },
     { "id": "travelup", "art": "mountain", "name": "TravelUp", "text": "A trekking map app for Android, with a prototype trip API behind it.", "tags": ["Flutter", "Node.js"], "private": true },
-    { "id": "studypack", "art": "book", "name": "CSDL Study Pack", "text": "Saves course materials from the UTC LMS into a tidy offline study pack.", "tags": ["JavaScript", "Playwright"], "url": "https://github.com/Raindropdrops/ToolCSDL" },
     { "id": "robotline", "art": "robot", "name": "Robotline", "text": "A line-following robot with PID steering, sensor calibration and obstacle handling.", "tags": ["C++", "Arduino"], "url": "https://github.com/Raindropdrops/Robotline" }
   ]
 }
